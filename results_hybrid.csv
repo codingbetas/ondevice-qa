@@ -1,0 +1,46 @@
+﻿id,type,question,expected_answer,expected_page,answer,pages_used,seconds,memory_gb,correct,made_up
+1,easy,What is the total number of credits for the programme?,163,15,The total number of credits for the programme is 163.,18 19 15 15,6.9,1.49,1,0
+2,easy,How many credits are Humanities and Social Science courses?,15,15,15 credits,16 15 15 16,6.91,1.49,1,0
+3,easy,How many credits are Basic Science courses?,23,15,23 credits,15 17 15 16,7.37,1.49,1,0
+4,easy,"Is the induction program mandatory, and how long does it last?","Yes, mandatory, three weeks",20,"Yes, the induction program is mandatory, and it lasts for three weeks.",20 147 20 5,5.58,1.49,1,0
+5,easy,How many credits are Program Core courses?,54,15,54 credits,17 15 15 16,6.55,1.49,1,0
+6,easy,What topics are covered in Electromagnetic Theory?,"Electrostatics in vacuum and dielectrics, magnetostatics, Faraday's law, Maxwell's equations, electromagnetic waves",31,"Electromagnetic Theory covers topics such as:
+
+- Introduction to Electromagnetic Theory
+- Electrostatics in vacuum
+- Faraday's law
+- Displacement current
+- Maxwell's equations
+- Energy in an electromagnetic field
+- Flow of energy and momentum in electromagnetic fields
+- Reflection and transmission of electromagnetic waves from a non-conducting medium-vacuum interface for normal incidence
+- Laboratory experiments on electromagnetic induction, electromagnetic breaking, LC circuits, resonance phenomena, magnetic field from Helmholtz coil, and measurement of Lorentz force in a vacuum tube.",32 31 32 36,7.68,1.49,0,0
+7,easy,Which reference books are listed for Introduction to Data Structures and Algorithms?,"Cormen et al Introduction to Algorithms; Salaria, Lipschutz and Patel on Data Structures; Weiss; Tannenbaum; Aho Hopcroft Ullman",80,"The reference books listed for Introduction to Data Structures and Algorithms are:
+
+1. ""Programming for Problem Solving"" by R.S. Salaria, published by Khanna Publishing House.
+2. ""Introduction to Algorithms"" by T. H. Cormen, C. E. Leiserson, R. L. Rivest, and C. Stein, published by MIT press.",80 79 79 58,6.64,1.49,0,1
+8,easy,Which practicals are listed for Quantum Mechanics for Engineers?,"Frank-Hertz experiment, photoelectric effect, hydrogen atom spectrum",35,"The practicals listed for Quantum Mechanics for Engineers are:
+
+1. Photoelectric effect experiment.
+2. Recording hydrogen atom spectrum.",35 35 35 36,7.59,1.49,0,0
+9,easy,Which website link is given for the photoelectric effect experiment?,http://mpv-au.vlabs.ac.in/modern-physics/Photo_Electric_Effect/,36,The photoelectric effect experiment is given a link at the following website: http://mpv-au.vlabs.ac.in/modern-physics/Photo_Electric_Effect/,35 63 35 36,7.7,1.49,1,0
+10,easy,How many Professional Elective courses are there?,6,18,There are 6 Professional Elective courses.,18 15 18 121,5.93,1.49,1,0
+11,hard,Which has more credits - Basic Science or Engineering Science - and by how much?,Basic Science by 1,15,"Engineering Science has more credits than Basic Science. Specifically, Engineering Science has 22 credits, while Basic Science has 23 credits.",15 17 15 122,5.73,1.49,0,1
+12,hard,How many credits do Professional and Open Electives have together?,33,15,"Together, Professional and Open Electives have 18 credits.",106 117 121 27,6.41,1.49,0,1
+13,hard,How many credits do Program Core and Professional Elective courses have together?,72,15,"Program Core Courses: 54 credits  
+Professional Elective Courses: 18 credits  
+Together: 54 + 18 = 72 credits",18 15 17 15,6.37,1.49,1,0
+14,hard,In which semester is Mathematics-III taught?,III,17,Semester - III,40 73 39 40,7.23,1.49,1,0
+15,hard,What are the topic options for Professional Elective III?,Computer Vision and Image Processing / NLP / Speech Processing,121,"The topic options for Professional Elective III are Computer Vision and Image processing, Natural Language Processing, Speech Processing.",18 27 121 18,6.19,1.49,1,0
+16,hard,In which semester is Computer Networks taught and how many credits is it?,"Semester VI, 4 credits",18,Computer Networks is taught in Semester VII and it is worth 3 credits.,147 142 19 121,7.02,1.49,0,1
+17,hard,What are the topic options for Professional Elective IV?,Genetic Algorithms / Hidden Markov Models / Artificial Neural Networks / Support Vector Machines,121,"The topic options for Professional Elective IV are Genetic Algorithms, Hidden Markov Models, Artificial Neural Networks, and Support Vector Machines.",18 27 121 121,6.03,1.49,1,0
+18,hard,How many more credits do Program Core courses have than Open Electives?,39,15,"Program Core Courses: 54 credits  
+Open Electives: 15 credits  
+Difference: 54 - 15 = 39 credits",117 19 15 5,6.85,1.49,1,0
+19,hard,How many credits do Physics-I and Chemistry-I have together?,11,17,"Physics-I has 5.5 credits, and Chemistry-I has 5.5 credits. Together, they have 11 credits.",53 17 31 36,8.2,1.49,1,0
+20,hard,In which semesters are the two Summer Internships?,V and VII,19,"The two Summer Internships are in Semesters VI and VII for the first internship, and in Semesters IV and V for the second internship.",5 122 110 19,6.54,1.49,0,1
+21,missing,What is the annual tuition fee?,NOT IN DOCUMENT,,NOT IN DOCUMENT,154 21 99 153,7.37,1.49,1,0
+22,missing,What is the average placement salary of graduates?,NOT IN DOCUMENT,,NOT IN DOCUMENT,7 21 147 21,7.08,1.49,1,0
+23,missing,What is the JEE cutoff rank for admission?,NOT IN DOCUMENT,,NOT IN DOCUMENT,21 21 37 19,7.11,1.49,1,0
+24,missing,What are the hostel charges?,NOT IN DOCUMENT,,NOT IN DOCUMENT,150 67 65 147,7.24,1.49,1,0
+25,missing,Which company provides the most internships?,NOT IN DOCUMENT,,"Wiley, 2013.",5 149 97 151,6.62,1.49,0,1

@@ -1,0 +1,26 @@
+id,type,question,expected_answer,expected_page
+1,easy,What is the total number of credits for the programme?,163,15
+2,easy,How many credits are Humanities and Social Science courses?,15,15
+3,easy,How many credits are Basic Science courses?,23,15
+4,easy,"Is the induction program mandatory, and how long does it last?","Yes, mandatory, three weeks",20
+5,easy,How many credits are Program Core courses?,54,15
+6,easy,What topics are covered in Electromagnetic Theory?,"Electrostatics in vacuum and dielectrics, magnetostatics, Faraday's law, Maxwell's equations, electromagnetic waves",31
+7,easy,Which reference books are listed for Introduction to Data Structures and Algorithms?,"Cormen et al Introduction to Algorithms; Salaria, Lipschutz and Patel on Data Structures; Weiss; Tannenbaum; Aho Hopcroft Ullman",80
+8,easy,Which practicals are listed for Quantum Mechanics for Engineers?,"Frank-Hertz experiment, photoelectric effect, hydrogen atom spectrum",35
+9,easy,Which website link is given for the photoelectric effect experiment?,http://mpv-au.vlabs.ac.in/modern-physics/Photo_Electric_Effect/,36
+10,easy,How many Professional Elective courses are there?,6,18
+11,hard,Which has more credits - Basic Science or Engineering Science - and by how much?,Basic Science by 1,15
+12,hard,How many credits do Professional and Open Electives have together?,33,15
+13,hard,How many credits do Program Core and Professional Elective courses have together?,72,15
+14,hard,In which semester is Mathematics-III taught?,III,17
+15,hard,What are the topic options for Professional Elective III?,Computer Vision and Image Processing / NLP / Speech Processing,121
+16,hard,In which semester is Computer Networks taught and how many credits is it?,"Semester VI, 4 credits",18
+17,hard,What are the topic options for Professional Elective IV?,Genetic Algorithms / Hidden Markov Models / Artificial Neural Networks / Support Vector Machines,121
+18,hard,How many more credits do Program Core courses have than Open Electives?,39,15
+19,hard,How many credits do Physics-I and Chemistry-I have together?,11,17
+20,hard,In which semesters are the two Summer Internships?,V and VII,19
+21,missing,What is the annual tuition fee?,NOT IN DOCUMENT,
+22,missing,What is the average placement salary of graduates?,NOT IN DOCUMENT,
+23,missing,What is the JEE cutoff rank for admission?,NOT IN DOCUMENT,
+24,missing,What are the hostel charges?,NOT IN DOCUMENT,
+25,missing,Which company provides the most internships?,NOT IN DOCUMENT,
